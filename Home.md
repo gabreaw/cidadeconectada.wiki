@@ -1,3 +1,4 @@
+
 <tbody style="width: 25%; border: 2px solid black;">
 <tr>
 <td>
@@ -6,10 +7,9 @@
 </tr>
 <tr>
 </tbody>
-# Universidade Comunitária da Região de Chapecó Unochapecó
-## -
-# Escola Politécnica
 
+# Universidade Comunitária da Região de Chapecó - Unochapecó
+# Escola Politécnica
 - Ciência da Computação/Sistemas de Informação
 
 <br>
