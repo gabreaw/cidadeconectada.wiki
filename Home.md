@@ -235,6 +235,13 @@ rectangle "Cidade Conectada" as System {
 ![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
 ### 2.2.2. Fluxos dos casos de uso expandido
+### 2.2.2.1 Caso de uso expandido "Cidade Conectada" <br>
+Caso de uso: Cidade conectada <br>
+Ator: Cidadão <br>
+Propósito: Registrar um problema. <br>
+Descrição: O Cidadão visualiza um problema que deseja que receba atenção da prefeitura, para futuramente ser consertado. <br>
+Tipo: Essencial <br>
+
 | Ações do Ator | Ações do sistema |
 | ------------- | ---------------- |
 | 1- Selecionar categoria | |
@@ -246,6 +253,7 @@ rectangle "Cidade Conectada" as System {
 | | 9 - Atualizar status |
 | 10 - Acompanhar status |
 | | 11 - Finalizar Problema |
+
 ## 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido
 ( tabela com relação ação ator/sistema )
 ![diagrama de uso](https://github.com/gabreaw/cidadeconectada/blob/main/abex%20modelagem%20de%20processos.png)
