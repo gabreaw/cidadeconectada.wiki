@@ -1,0 +1,91 @@
+# Universidade Comunitária da Região de Chapecó Unochapecó
+# Escola Politécnica
+# Ciência da Computação/Sistemas de Informação
+
+
+
+
+
+
+
+
+# > **Cidade Conectada**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Equipe:
+Fernando Vassoler;
+Gustavo;
+Gabriel Worm;
+Amanda;
+Pablo;
+
+
+
+
+
+
+
+
+
+
+# 1. Introdução
+## 1.1. Resumo do Projeto - Descrição textual
+Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunicação dos moradores com a prefeitura, utilizando um software que servirá como um fórum online onde os cidadãos irão relatar os problemas encontrado nas ruas, por exemplo uma estrada sem asfalto, uma via com muito buracos, bairros sem água ou luz, até mesmo luz de postes, entre outras opções que podemos dar ao usuário. Assim a prefeitura receberá as reclamações e dará alguma solução ou resposta ao mesmo. Ou seja, nosso software será um mediador entre a prefeitura e os cidadãos facilitando essa comunicação.
+
+
+## 1.2. Plataforma de Desenvolvimento
+Desenvolvimento Web
+Tecnologias Utilizadas:
+Linguagens de Programação: HTML, CSS, TypeScript, PHP
+Frameworks e Bibliotecas: (Mencionar quaisquer frameworks específicos, como Angular, React, ou Vue.js, que estejam sendo usados)
+Banco de Dados: (Se estiver sendo utilizado algum banco de dados, como MySQL ou PostgreSQL)
+	
+## 1.3. Plataforma de operação
+## 1.4. Definições e siglas
+## 1.5. Perspectiva do produto
+### 1.5.1. Modos de operação
+### 1.5.2. Requisitos de adaptação ao ambiente
+## 1.6. Funções do produto
+## 1.7. Características dos usuários
+## 1.8. Restrições
+## 1.9. Hipótese de trabalho
+# 2. Requisitos específicos
+## 2.1. Interfaces externas
+### 2.1.1. Visão geral
+### 2.1.2. Requisitos para interface gráficas de usuário
+## 2.2. Requisitos funcionais
+### 2.2.1. Diagramas de casos de uso
+### 2.2.2. Fluxos dos casos de uso
+## 2.3. Requisitos não-funcionais
+### 2.3.1. Requisitos de desempenho
+Requisitos de dados persistentes
+Restrições ao desenho
+Atributos de Qualidade
+Objetos/Classes
+Modelo Conceitual
+DSS - Diagramas de Sequência do Sistema
+Contratos (das operações do DSS)
+Classes de Implementação
+Análise da UCP
+Referências
+
+
