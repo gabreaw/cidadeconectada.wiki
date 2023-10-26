@@ -235,7 +235,8 @@ rectangle "Cidade Conectada" as System {
 ![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
 ### 2.2.2. Fluxos dos casos de uso
-| Ações do Ator| Ações do sistema |
+| Ações do Ator | Ações do sistema |
+| ------------- | ---------------- |
 | 1- Selecionar categoria | |
 | 2- Logar | 3 - Validar login |
 | 4 - Cadastrar informações do problema | |
