@@ -49,15 +49,17 @@ Pablo;
 
 # 1. Introdução
 ## 1.1. Resumo do Projeto - Descrição textual
+
 Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunicação dos moradores com a prefeitura, utilizando um software que servirá como um fórum online onde os cidadãos irão relatar os problemas encontrado nas ruas, por exemplo uma estrada sem asfalto, uma via com muito buracos, bairros sem água ou luz, até mesmo luz de postes, entre outras opções que podemos dar ao usuário. Assim a prefeitura receberá as reclamações e dará alguma solução ou resposta ao mesmo. Ou seja, nosso software será um mediador entre a prefeitura e os cidadãos facilitando essa comunicação.
 
 
 ## 1.2. Plataforma de Desenvolvimento
-Desenvolvimento Web
-Tecnologias Utilizadas:
-Linguagens de Programação: HTML, CSS, TypeScript, PHP
-Frameworks e Bibliotecas: BootStrap
-Banco de Dados: PostreSQL
+
+Desenvolvimento Web <br>
+Tecnologias Utilizadas: <br>
+Linguagens de Programação: HTML, CSS, TypeScript, PHP <br>
+Frameworks e Bibliotecas: BootStrap <br>
+Banco de Dados: PostreSQL <br>
 	
 ## 1.3. Plataforma de operação
 ## 1.4. Definições e siglas
