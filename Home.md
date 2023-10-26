@@ -53,7 +53,21 @@ A plataforma de operação para o sistema "Cidade Conectada" deve atender aos se
 ## 1.4. Definições e siglas
 ## 1.5. Perspectiva do produto
 ### 1.5.1. Modos de operação
+- **Modo Front-end:** Os cidadãos acessarão o sistema por meio de um frontend web acessível por navegadores da web modernos em seus dispositivos, como computadores, smartphones e tablets. Isso permitirá que eles relatem problemas e interajam com a plataforma de forma intuitiva.
+
+- **Modo Back-end:** A equipe de administração e suporte da prefeitura utilizará um painel de administração baseado na web para gerenciar e responder às solicitações dos cidadãos. O backend é responsável por processar as reclamações, fornecer respostas e gerenciar o sistema de forma eficiente.
 ### 1.5.2. Requisitos de adaptação ao ambiente
+Para garantir a aderência à legislação e a operação eficaz do sistema em ambientes específicos, consideramos os seguintes aspectos:
+
+- **Aspectos Legais:** O sistema "Cidade Conectada" deve estar em conformidade com a legislação local aplicável, especialmente em relação à privacidade dos dados dos cidadãos e outras regulamentações relevantes.
+
+- **Ambientes Críticos:** Caso o sistema seja implantado em ambientes críticos, como indústria ou automação, os requisitos de segurança e disponibilidade podem ser adaptados para atender às necessidades específicas desses ambientes.
+
+- **Protocolos de Comunicação:** Se for necessário, o sistema pode ser adaptado para utilizar protocolos de comunicação específicos para integração com sistemas de terceiros ou infraestrutura de cidade inteligente.
+
+Esta seção fornece uma visão geral dos modos de operação do sistema e identifica possíveis requisitos de adaptação ao ambiente. A aderência à legislação e a consideração de ambientes críticos são essenciais para o sucesso da implantação do sistema em diferentes cenários.
+Este texto aborda os modos de operação do sistema e os requisitos de adaptação ao ambiente do projeto "Cidade Conectada". Você pode copiar e colar este texto no seu arquivo Wiki do GitHub e personalizá-lo conforme necessário.
+
 ## 1.6. Funções do produto
 ## 1.7. Características dos usuários
 ## 1.8. Restrições
