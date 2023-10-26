@@ -56,8 +56,8 @@ Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunic
 Desenvolvimento Web
 Tecnologias Utilizadas:
 Linguagens de Programação: HTML, CSS, TypeScript, PHP
-Frameworks e Bibliotecas: (Mencionar quaisquer frameworks específicos, como Angular, React, ou Vue.js, que estejam sendo usados)
-Banco de Dados: (Se estiver sendo utilizado algum banco de dados, como MySQL ou PostgreSQL)
+Frameworks e Bibliotecas: BootStrap
+Banco de Dados: PostreSQL
 	
 ## 1.3. Plataforma de operação
 ## 1.4. Definições e siglas
