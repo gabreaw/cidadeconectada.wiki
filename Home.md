@@ -37,8 +37,19 @@ Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunic
 
 - **Plataforma de Hardware:** <br>
   - Usuários poderão usar tanto um Computador quanto seu próprio celular, ficando à preferencia do usuário
-	
-## 1.3. Plataforma de operação
+
+## 1.3. Plataforma de Operação
+
+A plataforma de operação para o sistema "Cidade Conectada" deve atender aos seguintes requisitos mínimos:
+
+- **Sistema Operacional:** O sistema é para ser executado em sistemas Windows, macOS e Linux.
+
+- **Navegador Web:** Os cidadãos podem acessar o sistema através de navegadores da web modernos, como Google Chrome, Mozilla Firefox, Microsoft Edge, e Safari.
+
+- **Conexão com a Internet:** Para acessar as informações em tempo real, os usuários devem estar conectados à Internet.
+
+- **Habilitação de Cookies:** É necessário que os cookies estejam habilitados no navegador para manter a sessão do usuário e fornecer funcionalidades personalizadas.
+
 ## 1.4. Definições e siglas
 ## 1.5. Perspectiva do produto
 ### 1.5.1. Modos de operação
