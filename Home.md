@@ -1,46 +1,18 @@
 # Universidade Comunitária da Região de Chapecó Unochapecó
+## -
 # Escola Politécnica
-# Ciência da Computação/Sistemas de Informação
+### Ciência da Computação/Sistemas de Informação
 
-
-
-<br>
-<br>
-
-
-> #  **Cidade Conectada**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <strong>Cidade Conectada</strong>
+</p>
 
 ### Equipe:
-Fernando Vassoler;
-Gustavo;
-Gabriel Worm;
-Amanda;
-Pablo;
-
-
-
-
-
+- Fernando Vassoler
+- Gustavo
+- Gabriel Worm
+- Amanda
+- Pablo
 
 
 
