@@ -1,3 +1,11 @@
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td>
+<img src=  align=right width="70" height="85"/>
+</td>
+</tr>
+<tr>
+</tbody>
 # Universidade Comunitária da Região de Chapecó Unochapecó
 ## -
 # Escola Politécnica
