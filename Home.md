@@ -17,7 +17,7 @@
 > # **Cidade Conectada**
 
 
-[image](https://github.com/gabreaw/cidadeconectada/assets/114179771/f7cb566b-52ba-44a3-821e-dbd5e2ca3af2)
+![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/f7cb566b-52ba-44a3-821e-dbd5e2ca3af2)
 
 <br>
 
