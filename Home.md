@@ -80,6 +80,22 @@ Para garantir a aderência à legislação e a operação eficaz do sistema em a
 
 
 ## 1.7. Características dos usuários
+
+- **Formação e Especialidades dos Usuários:**
+  - Os usuários do sistema "Cidade Conectada" podem incluir uma ampla gama de pessoas, desde cidadãos com ensino médio até especialistas, engenheiros e doutores. O sistema é projetado para ser acessível e útil para um público diversificado, porém visando apenas pessoas maiores de idade.
+
+- **Cargo ou Função:**
+  - Os cidadãos que utilizam o sistema desempenham o papel de denunciantes de problemas na cidade, enquanto a equipe da prefeitura, que inclui administradores e suporte, atua na resolução desses problemas.
+
+- **Permissão de Acesso:**
+  - Os cidadãos têm permissões para relatar problemas, interagir com outros posts e acompanhar o status de suas reclamações. A equipe da prefeitura tem permissões adicionais para gerenciar as reclamações e responder aos cidadãos.
+
+- **Frequência de Uso:**
+  - A frequência de uso varia, mas os cidadãos podem acessar o sistema sempre que desejarem relatar um problema. A equipe da prefeitura usará o sistema diariamente para gerenciar as reclamações, dependendo sempre da sua carga horária e disponibilidade.
+
+- **Proficiência no Processo de Negócio:**
+  - Os cidadãos são proficientes em relatar problemas urbanos, enquanto a equipe da prefeitura é proficiente em lidar com as questões administrativas e de infraestrutura da cidade.
+
 ## 1.8. Restrições
 ## 1.9. Hipótese de trabalho
 # 2. Requisitos específicos
