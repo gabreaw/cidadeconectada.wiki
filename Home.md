@@ -33,7 +33,7 @@ Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunic
 - **Tecnologias Utilizadas:**
   - Linguagens de Programação: HTML, CSS, TypeScript, PHP
   - Frameworks e Bibliotecas: BootStrap
-  - Banco de Dados: PostreSQL
+  - Banco de Dados: PostgreSQL
 
 - **Plataforma de Hardware:** <br>
   - Usuários poderão usar tanto um Computador quanto seu próprio celular, ficando à preferencia do usuário
@@ -69,6 +69,16 @@ Para garantir a aderência à legislação e a operação eficaz do sistema em a
 - **Protocolos de Comunicação:** Se for necessário, o sistema pode ser adaptado para utilizar protocolos de comunicação específicos para integração com sistemas de terceiros ou infraestrutura de cidade inteligente.
 
 ## 1.6. Funções do produto
+
+- **R1.1 - Relatar Problemas:** Os cidadãos podem relatar problemas encontrados nas ruas, como estradas danificadas, falta de água, falta de luz, buracos nas vias e outros problemas urbanos. O objetivo desta função é permitir que os cidadãos informem à prefeitura sobre questões que requerem atenção.
+
+- **R1.2 - Acompanhar Status:** Os cidadãos podem acompanhar o status das suas reclamações e solicitações anteriores. O objetivo é fornecer transparência e informações em tempo real sobre o progresso das resoluções.
+
+- **R1.3 - Comunicação com a Prefeitura:** O sistema atua como um mediador entre os cidadãos e a prefeitura, permitindo que a prefeitura responda às reclamações, ofereça soluções e se comunique diretamente com os cidadãos.
+
+- **R1.4 - Visualização de Posts e Interação:** Além de relatar problemas, os cidadãos podem visualizar os posts de outros usuários e interagir com eles. Isso inclui a capacidade de curtir posts, comentar e fornecer feedback sobre as reclamações de outros cidadãos. O objetivo desta função é estimular o engajamento e dar maior visibilidade às questões mais urgentes, ou até fazer os próprios cidadãos se ajudarem em questões mais simples.
+
+
 ## 1.7. Características dos usuários
 ## 1.8. Restrições
 ## 1.9. Hipótese de trabalho
