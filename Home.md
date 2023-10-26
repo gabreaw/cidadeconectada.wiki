@@ -183,6 +183,8 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
 ### 2.2.1. Diagramas de casos de uso
 ### 2.2.2. Fluxos dos casos de uso
+## 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido
+
 ## 2.3. Requisitos não-funcionais
 ### 2.3.1. Requisitos de desempenho
 ### 2.3.2. Requisitos de dados persistentes
