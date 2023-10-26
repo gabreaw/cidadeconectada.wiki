@@ -97,12 +97,90 @@ Para garantir a aderência à legislação e a operação eficaz do sistema em a
   - Os cidadãos são proficientes em relatar problemas urbanos, enquanto a equipe da prefeitura é proficiente em lidar com as questões administrativas e de infraestrutura da cidade.
 
 ## 1.8. Restrições
+
+- **Lei Geral de Proteção de Dados (LGPD):**
+  - O sistema "Cidade Conectada" deve cumprir integralmente as disposições da Lei Geral de Proteção de Dados (LGPD) em relação à coleta, armazenamento e processamento de dados pessoais dos cidadãos. Isso inclui a necessidade de obter consentimento explícito para a coleta de dados e garantir medidas rigorosas de segurança e privacidade dos dados.
+
+- **Restrições Técnicas:**
+  - O sistema deve operar em uma variedade de dispositivos e sistemas operacionais, o que pode impor desafios técnicos na garantia de compatibilidade e desempenho adequado em diferentes plataformas.
+
+- **Restrições Orçamentárias:**
+  - O projeto está sujeito a limitações orçamentárias que podem afetar o escopo e os recursos disponíveis para o desenvolvimento do sistema.
+
+- **Requisitos de Disponibilidade:**
+  - O sistema deve estar disponível 24/7 para os cidadãos relatarem problemas, o que implica em requisitos de alta disponibilidade e redundância.
+
+- **Escalabilidade:**
+  - À medida que mais cidadãos usam o sistema, é importante que seja escalável para acomodar um aumento no número de reclamações e interações.
+
 ## 1.9. Hipótese de trabalho
+
+- **Sistema Operacional:**
+  - Partimos da hipótese de que o sistema será desenvolvido para ser compatível com os principais sistemas operacionais, incluindo Windows, macOS e Linux.
+
+- **Versão de Ferramentas de Software:**
+  - As ferramentas de software, como IDEs e servidores web, serão utilizadas nas versões mais recentes disponíveis no início do projeto.
+
+- **Licenças de Bibliotecas e Subsistemas:**
+  - Pressupomos que todas as bibliotecas e subsistemas utilizados no projeto possuem licenças de código aberto ou licenças comerciais adequadas para o desenvolvimento do sistema.
+
+- **Compatibilidade com Navegadores Web:**
+  - O sistema será desenvolvido com a hipótese de compatibilidade com os navegadores da web mais amplamente utilizados, como Google Chrome, Mozilla Firefox, Microsoft Edge e Safari.
+
+- **Disponibilidade de Conexão com a Internet:**
+  - Trabalhamos sob a hipótese de que os cidadãos terão acesso à Internet para relatar problemas e interagir com o sistema, para assim podermos garantir que será atualizada em tempo real para os cidadãos
+
 # 2. Requisitos específicos
 ## 2.1. Interfaces externas
 ### 2.1.1. Visão geral
+
+- **Interface de Usuário (UI):** A interface de usuário é a principal interface externa, permitindo que os cidadãos relatem problemas, interajam com posts de outros usuários e acessem informações sobre reclamações anteriores. Ela é projetada para ser amigável e de fácil uso.
+
+- **Interface de Administração (Backend):** Os administradores e a equipe de suporte da prefeitura usam uma interface de administração baseada na web para gerenciar e responder às reclamações dos cidadãos. Esta interface oferece ferramentas para revisar, classificar e encaminhar problemas para a resolução.
+
+- **Banco de Dados (SGBD):** O sistema interage com um Sistema de Gerenciamento de Banco de Dados (SGBD), como o PostgreSQL, para armazenar e recuperar informações sobre reclamações, cidadãos e ações da prefeitura.
+
+- **Navegadores da Web:** Os cidadãos podem acessar o sistema por meio de navegadores da web modernos, como Google Chrome, Mozilla Firefox, Microsoft Edge e Safari.
+
+- **APIs Externas:** O sistema pode interagir com APIs externas, como serviços de geolocalização, para fornecer informações sobre a localização de problemas relatados.
+
+- **Relatórios e Dashboards:** O sistema gera relatórios e dashboards que oferecem insights sobre o status das reclamações, métricas de desempenho e outras análises relevantes.
+
 ### 2.1.2. Requisitos para interface gráficas de usuário
+
+
 ## 2.2. Requisitos funcionais
+
+#### a. Layout Gráfico
+
+Alguns elementos do layout gráfico sugerido para a interface principal do cidadão:
+
+- Página inicial com um feed de posts de reclamações.
+- Página de relato de problemas com campos para título, descrição e localização.
+- Página de perfil do usuário com informações pessoais e histórico de reclamações.
+- Página de detalhes da reclamação com comentários e interações.
+- Página de administração com ferramentas de gerenciamento de reclamações.
+
+#### b. Relacionamentos com Outras Interfaces
+
+As interfaces do cidadão e da administração se relacionam para permitir que os administradores respondam às reclamações dos cidadãos. Além disso, a interface interage com o banco de dados para armazenar e recuperar informações.
+
+#### c. Diagrama de Estados/Atividades
+
+Um diagrama de estados/atividades pode ser útil para entender o fluxo de interações do usuário na interface, como o ciclo de relatar problemas, acompanhá-los e interagir com outros posts.
+
+#### d. Campos de Dados da Interface
+
+Campos de dados na interface do cidadão incluem título, descrição do problema, localização e outros detalhes relevantes. A interface de administração inclui campos para revisão, classificação e encaminhamento de reclamações.
+
+#### e. Comandos da Interface
+
+Os comandos da interface incluem ações como "Relatar Problema," "Comentar," "Curtir" e "Responder."
+
+#### f. BPM (Business Process Model)
+
+O BPM do sistema descreve o processo de tratamento de reclamações, desde o relato inicial até a resolução. Ele inclui etapas como revisão, classificação, encaminhamento e resposta.
+
 ### 2.2.1. Diagramas de casos de uso
 ### 2.2.2. Fluxos dos casos de uso
 ## 2.3. Requisitos não-funcionais
