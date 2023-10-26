@@ -8,12 +8,11 @@
 </p>
 
 ### Equipe:
-- Fernando Vassoler
-- Gustavo
-- Gabriel Worm
-- Amanda
-- Pablo
-
+- Fernando Vassoler <br>
+- Gustavo <br>
+- Gabriel Worm <br>
+- Amanda <br>
+- Pablo <br>
 
 
 
