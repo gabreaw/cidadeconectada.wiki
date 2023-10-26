@@ -33,6 +33,9 @@ Tecnologias Utilizadas: <br>
 Linguagens de Programação: HTML, CSS, TypeScript, PHP <br>
 Frameworks e Bibliotecas: BootStrap <br>
 Banco de Dados: PostreSQL <br>
+
+Plataforma de Hardware: <br>
+Usuários poderão usar tanto um Computador quanto seu próprio celular, ficando à preferencia do usuário
 	
 ## 1.3. Plataforma de operação
 ## 1.4. Definições e siglas
