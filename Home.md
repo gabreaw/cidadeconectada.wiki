@@ -4,7 +4,7 @@
 ### Ciência da Computação/Sistemas de Informação
 
 <p align="center">
-  <strong>Cidade Conectada</strong>
+  # **Cidade Conectada**
 </p>
 
 ### Equipe:
