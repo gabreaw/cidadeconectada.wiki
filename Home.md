@@ -182,8 +182,12 @@ Os comandos da interface incluem ações como "Relatar Problema," "Comentar," "C
 O BPM do sistema descreve o processo de tratamento de reclamações, desde o relato inicial até a resolução. Ele inclui etapas como revisão, classificação, encaminhamento e resposta.
 
 ### 2.2.1. Diagramas de casos de uso
+( Adicionar caso de uso aqui )
+
 ### 2.2.2. Fluxos dos casos de uso
+( piroca )
 ## 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido
+( tabela com relação ação ator/sistema )
 ![diagrama de uso](https://github.com/gabreaw/cidadeconectada/blob/main/abex%20modelagem%20de%20processos.png)
 
 ## 2.3. Requisitos não-funcionais
