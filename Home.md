@@ -2,8 +2,9 @@
 ## -
 # Escola Politécnica
 ### Ciência da Computação/Sistemas de Informação
-
-  # **Cidade Conectada**
+<p align="center">
+  # ** Cidade Conectada **
+</p>
 
 
 ### Equipe:
