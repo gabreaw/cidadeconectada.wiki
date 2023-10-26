@@ -77,15 +77,15 @@ Banco de Dados: (Se estiver sendo utilizado algum banco de dados, como MySQL ou 
 ### 2.2.2. Fluxos dos casos de uso
 ## 2.3. Requisitos não-funcionais
 ### 2.3.1. Requisitos de desempenho
-Requisitos de dados persistentes
-Restrições ao desenho
-Atributos de Qualidade
-Objetos/Classes
-Modelo Conceitual
-DSS - Diagramas de Sequência do Sistema
-Contratos (das operações do DSS)
-Classes de Implementação
-Análise da UCP
-Referências
+### 2.3.2. Requisitos de dados persistentes
+### 2.3.3. Restrições ao desenho
+### 2.3.4. Atributos de Qualidade
+## 2.4. Objetos/Classes
+### 2.4.1. Modelo Conceitual
+### 2.4.2. DSS - Diagramas de Sequência do Sistema
+### 2.4.3. Contratos (das operações do DSS)
+## 2.5. Classes de Implementação
+# 3. Análise da UCP
+# 4. Referências
 
 
