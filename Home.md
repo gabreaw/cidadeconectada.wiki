@@ -182,7 +182,49 @@ Os comandos da interface incluem ações como "Relatar Problema," "Comentar," "C
 O BPM do sistema descreve o processo de tratamento de reclamações, desde o relato inicial até a resolução. Ele inclui etapas como revisão, classificação, encaminhamento e resposta.
 
 ### 2.2.1. Diagramas de casos de uso
-( Adicionar caso de uso aqui )
+
+@startuml
+!define RECTANGLE class
+
+!define ROUND_RECTANGLE class
+
+!define USER user
+
+!define SYSTEM system
+
+!define ACTOR actor
+
+!define LEFT to left
+
+!define UP to up
+
+!define DOWN to down
+
+title Casos de Uso - Cidade Conectada
+
+actor "Cidadão" as Citizen
+actor "Equipe da Prefeitura" as Team
+
+rectangle "Cidade Conectada" as System {
+  Citizen --> (Relatar Problema) 
+  Citizen --> (Acompanhar Status) 
+  Citizen --> (Visualizar Posts) 
+  Citizen --> (Interagir com Posts) 
+  Team --> (Administrar Reclamações)
+  (Relatar Problema) --> (Avaliar Reclamação)
+  (Administrar Reclamações) --> (Responder Reclamação)
+  (Visualizar Posts) --> (Comentar em Posts)
+  (Visualizar Posts) --> (Curtir Posts) 
+  (Interagir com Posts) --> (Comentar em Posts)
+  (Interagir com Posts) --> (Curtir Posts)
+  (Relatar Problema) --> (Verificar Status)
+  (Acompanhar Status) --> (Verificar Status) 
+  (Avaliar Reclamação) --> (Registrar Solução) 
+}
+
+@enduml
+
+![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
 ### 2.2.2. Fluxos dos casos de uso
 ( piroca )
