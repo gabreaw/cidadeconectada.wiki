@@ -65,8 +65,6 @@ Para garantir a aderência à legislação e a operação eficaz do sistema em a
 
 - **Protocolos de Comunicação:** Se for necessário, o sistema pode ser adaptado para utilizar protocolos de comunicação específicos para integração com sistemas de terceiros ou infraestrutura de cidade inteligente.
 
-Esta seção fornece uma visão geral dos modos de operação do sistema e identifica possíveis requisitos de adaptação ao ambiente. A aderência à legislação e a consideração de ambientes críticos são essenciais para o sucesso da implantação do sistema em diferentes cenários.
-Este texto aborda os modos de operação do sistema e os requisitos de adaptação ao ambiente do projeto "Cidade Conectada". Você pode copiar e colar este texto no seu arquivo Wiki do GitHub e personalizá-lo conforme necessário.
 
 ## 1.6. Funções do produto
 ## 1.7. Características dos usuários
