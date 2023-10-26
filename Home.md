@@ -3,9 +3,11 @@
 # Escola Politécnica
 ### Ciência da Computação/Sistemas de Informação
 
+<br>
 
 > # **Cidade Conectada**
 
+<br>
 
 ### Equipe:
 - Fernando Vassoler <br>
