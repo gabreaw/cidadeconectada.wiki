@@ -28,14 +28,15 @@ Nosso sistema visa a melhoria da infraestrutura da cidade, facilitando a comunic
 
 ## 1.2. Plataforma de Desenvolvimento
 
-Desenvolvimento Web <br>
-Tecnologias Utilizadas: <br>
-Linguagens de Programação: HTML, CSS, TypeScript, PHP <br>
-Frameworks e Bibliotecas: BootStrap <br>
-Banco de Dados: PostreSQL <br>
+**Desenvolvimento Web**
 
-Plataforma de Hardware: <br>
-Usuários poderão usar tanto um Computador quanto seu próprio celular, ficando à preferencia do usuário
+- **Tecnologias Utilizadas:**
+  - Linguagens de Programação: HTML, CSS, TypeScript, PHP
+  - Frameworks e Bibliotecas: BootStrap
+  - Banco de Dados: PostreSQL
+
+- **Plataforma de Hardware:** <br>
+  - Usuários poderão usar tanto um Computador quanto seu próprio celular, ficando à preferencia do usuário
 	
 ## 1.3. Plataforma de operação
 ## 1.4. Definições e siglas
