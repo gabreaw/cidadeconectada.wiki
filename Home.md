@@ -240,6 +240,50 @@ rectangle "Cidade Conectada" as System {
 
 ![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
+### Modelo Conceitual:
+
+    @startuml
+    !define RECTANGLE class
+    !define ROUND_RECTANGLE class
+    !define USER user
+    !define SYSTEM system
+    !define ACTOR actor
+    !define LEFT to left
+    !define UP to up
+    !define DOWN to down
+
+    class Cidadao {
+        +RelatarProblema()
+        +AcompanharStatus()
+        +VisualizarPosts()
+        +InteragirComPosts()
+    }
+
+    class EquipePrefeitura {
+        +AdministrarReclamacoes()
+        +ResponderReclamacao()
+        +RegistrarSolucao()
+    }
+
+    class CidadeConectada {
+        +VerificarStatus()
+    }
+
+    Cidadao --> CidadeConectada : (RelatarProblema)
+    Cidadao --> CidadeConectada : (AcompanharStatus)
+    Cidadao --> CidadeConectada : (VisualizarPosts)
+    Cidadao --> CidadeConectada : (InteragirComPosts)
+    EquipePrefeitura --> CidadeConectada : (AdministrarReclamacoes)
+    Cidadao --> CidadeConectada : (VerificarStatus)
+    CidadeConectada --> EquipePrefeitura : (AvaliarReclamacao)
+    EquipePrefeitura --> CidadeConectada : (ResponderReclamacao)
+    EquipePrefeitura --> CidadeConectada : (RegistrarSolucao)
+
+    @enduml
+
+![](https://github.com/gabreaw/cidadeconectada/blob/main/ConecitualAbex.plantuml)
+
+
 ### 2.2.2. Fluxos dos casos de uso expandido
 ### 2.2.2.1 Caso de uso expandido "Cidade Conectada" <br>
 Caso de uso: Cidade conectada <br>
