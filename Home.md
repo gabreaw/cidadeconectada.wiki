@@ -7,7 +7,6 @@
 </tr>
 <tr>
 </tbody>
-![](https://github.com/gabreaw/cidadeconectada/blob/main/MapaConceitual.png)
 # Universidade Comunitária da Região de Chapecó - Unochapecó
 # Escola Politécnica
 - Ciência da Computação/Sistemas de Informação
@@ -281,7 +280,7 @@ rectangle "Cidade Conectada" as System {
 
     @enduml
 
-![](https://github.com/gabreaw/cidadeconectada/blob/main/ConecitualAbex.plantuml)
+![](https://github.com/gabreaw/cidadeconectada/blob/1e3624fb22ac24cc53aec4f08385d2eb4270b853/MapaConceitual.png.png)
 
 
 ### 2.2.2. Fluxos dos casos de uso expandido
