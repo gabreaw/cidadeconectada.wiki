@@ -7,7 +7,7 @@
 </tr>
 <tr>
 </tbody>
-
+![](https://github.com/gabreaw/cidadeconectada/blob/main/MapaConceitual.png.png)
 # Universidade Comunitária da Região de Chapecó - Unochapecó
 # Escola Politécnica
 - Ciência da Computação/Sistemas de Informação
