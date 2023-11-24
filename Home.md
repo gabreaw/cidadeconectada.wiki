@@ -7,6 +7,7 @@
 </tr>
 <tr>
 </tbody>
+
 # Universidade Comunitária da Região de Chapecó - Unochapecó
 # Escola Politécnica
 - Ciência da Computação/Sistemas de Informação
