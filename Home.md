@@ -197,46 +197,39 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
 ### 2.2.1. Diagramas de casos de uso
 
-@startuml
-!define RECTANGLE class
+  @startuml
+  !define RECTANGLE class
+  !define ROUND_RECTANGLE class
+  !define USER user
+  !define SYSTEM system
+  !define ACTOR actor
+  !define LEFT to lef
+  !define UP to up
+  !define DOWN to down
 
-!define ROUND_RECTANGLE class
+  title Casos de Uso - Cidade Conectada
 
-!define USER user
+  actor "Cidadão" as Citizen
+  actor "Equipe da Prefeitura" as Team
 
-!define SYSTEM system
+  rectangle "Cidade Conectada" as System {
+    Citizen --> (Relatar Problema) 
+    Citizen --> (Acompanhar Status) 
+    Citizen --> (Visualizar Posts) 
+    Citizen --> (Interagir com Posts) 
+    Team --> (Administrar Reclamações)
+    (Relatar Problema) --> (Avaliar Reclamação)
+    (Administrar Reclamações) --> (Responder Reclamação)
+    (Visualizar Posts) --> (Comentar em Posts)
+    (Visualizar Posts) --> (Curtir Posts) 
+    (Interagir com Posts) --> (Comentar em Posts)
+    (Interagir com Posts) --> (Curtir Posts)
+    (Relatar Problema) --> (Verificar Status)
+    (Acompanhar Status) --> (Verificar Status) 
+    (Avaliar Reclamação) --> (Registrar Solução) 
+  }
 
-!define ACTOR actor
-
-!define LEFT to left
-
-!define UP to up
-
-!define DOWN to down
-
-title Casos de Uso - Cidade Conectada
-
-actor "Cidadão" as Citizen
-actor "Equipe da Prefeitura" as Team
-
-rectangle "Cidade Conectada" as System {
-  Citizen --> (Relatar Problema) 
-  Citizen --> (Acompanhar Status) 
-  Citizen --> (Visualizar Posts) 
-  Citizen --> (Interagir com Posts) 
-  Team --> (Administrar Reclamações)
-  (Relatar Problema) --> (Avaliar Reclamação)
-  (Administrar Reclamações) --> (Responder Reclamação)
-  (Visualizar Posts) --> (Comentar em Posts)
-  (Visualizar Posts) --> (Curtir Posts) 
-  (Interagir com Posts) --> (Comentar em Posts)
-  (Interagir com Posts) --> (Curtir Posts)
-  (Relatar Problema) --> (Verificar Status)
-  (Acompanhar Status) --> (Verificar Status) 
-  (Avaliar Reclamação) --> (Registrar Solução) 
-}
-
-@enduml
+   @enduml
 
 ![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
