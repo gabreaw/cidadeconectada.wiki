@@ -241,7 +241,7 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
   !define LEFT to left
 
   ENTITY Cidadão {
-  + CidadãoID : int
+  +CidadãoID : int
   --
   Nome : string
   Email : string
@@ -249,7 +249,7 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
   }
 
   ENTITY Reclamação {
-  + ReclamaçãoID : int
+  +ReclamaçãoID : int
   --
   Titulo : string
   Descrição : string
@@ -259,25 +259,25 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
   }
 
   ENTITY Comentários {
-  + ComentáriosID : int
+  +ComentáriosID : int
   --
   Texto : string
   DataPostada : date
   }
 
   ENTITY Curtida {
-  + CurtidaID : int
+  +CurtidaID : int
   }
 
   ENTITY Prefeitura {
-  + PrefeituraID : int
+  +PrefeituraID : int
   --
   Nome : string
   Funcao : string
   }
 
   ENTITY Solução {
-  + SoluçãoID : int
+  +SoluçãoID : int
   --
   Descricao : string
   DataDeResolucao : date
