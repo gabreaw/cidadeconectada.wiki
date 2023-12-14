@@ -335,7 +335,3 @@ Tipo: Essencial <br>
 
 ![](https://github.com/gabreaw/cidadeconectada/blob/main/ccdes/p1.png)
 
-![](https://github.com/gabreaw/cidadeconectada/blob/main/ccdes/p2.png)
-
-![](https://github.com/gabreaw/cidadeconectada/blob/main/ccdes/p3.png)
-
