@@ -234,44 +234,64 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
 ### Modelo Conceitual:
 
-    @startuml
-    !define RECTANGLE class
-    !define ROUND_RECTANGLE class
-    !define USER user
-    !define SYSTEM system
-    !define ACTOR actor
-    !define LEFT to left
-    !define UP to up
-    !define DOWN to down
+  @startuml
+  !define ENTITY entity
+  !define DATABASE database
+  !define END end
+  !define LEFT to left
 
-    class Cidadao {
-        +RelatarProblema()
-        +AcompanharStatus()
-        +VisualizarPosts()
-        +InteragirComPosts()
-    }
+  ENTITY Cidadão {
+  + CidadãoID : int
+  --
+  Nome : string
+  Email : string
+  Senha : string
+  }
 
-    class EquipePrefeitura {
-        +AdministrarReclamacoes()
-        +ResponderReclamacao()
-        +RegistrarSolucao()
-    }
+  ENTITY Reclamação {
+  + ReclamaçãoID : int
+  --
+  Titulo : string
+  Descrição : string
+  Local : string
+  Status : string
+  DataReportada : date
+  }
 
-    class CidadeConectada {
-        +VerificarStatus()
-    }
+  ENTITY Comentários {
+  + ComentáriosID : int
+  --
+  Texto : string
+  DataPostada : date
+  }
 
-    Cidadao --> CidadeConectada : (RelatarProblema)
-    Cidadao --> CidadeConectada : (AcompanharStatus)
-    Cidadao --> CidadeConectada : (VisualizarPosts)
-    Cidadao --> CidadeConectada : (InteragirComPosts)
-    EquipePrefeitura --> CidadeConectada : (AdministrarReclamacoes)
-    Cidadao --> CidadeConectada : (VerificarStatus)
-    CidadeConectada --> EquipePrefeitura : (AvaliarReclamacao)
-    EquipePrefeitura --> CidadeConectada : (ResponderReclamacao)
-    EquipePrefeitura --> CidadeConectada : (RegistrarSolucao)
+  ENTITY Curtida {
+  + CurtidaID : int
+  }
 
-    @enduml
+  ENTITY Prefeitura {
+  + PrefeituraID : int
+  --
+  Nome : string
+  Funcao : string
+  }
+
+  ENTITY Solução {
+  + SoluçãoID : int
+  --
+  Descricao : string
+  DataDeResolucao : date
+  }
+
+  Cidadão --|{ Reclamação : Envia
+  Cidadão --|{ Comentários : Escreve
+  Cidadão --|{ Curtida : Curte
+  Reclamação --|{ Comentários : Tem
+  Reclamação --|{ Curtida : Tem
+  Reclamação --|{ Solução : Tem
+  Solução --|{ Prefeitura : Resolvido Por
+
+  @enduml
 
 ![](https://github.com/gabreaw/cidadeconectada/blob/main/conceitual.jpeg)
 
