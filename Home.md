@@ -23,10 +23,9 @@
 
 ### Equipe:
 - Fernando Vassoler <br>
-- Gustavo <br>
+- Gustavo Benazzi<br>
 - Gabriel Worm <br>
-- Amanda <br>
-- Pablo <br>
+- Amanda Gerhard<br>
 
 
 
