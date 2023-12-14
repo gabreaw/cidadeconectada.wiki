@@ -234,67 +234,64 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
 ### Modelo Conceitual:
 
-  @startuml
-!define ENTITY entity
+``` @startuml
+  !define ENTITY entity
+  !define DATABASE database
+  !define END end
+  !define LEFT to left
 
-!define DATABASE database
+  ENTITY Cidadão {
+    + CidadãoID : int
+    --
+    Nome : string
+    Email : string
+    Senha : string
+  }
 
-!define END end
+  ENTITY Reclamação {
+    + ReclamaçãoID : int
+    --
+    Titulo : string
+    Descrição : string
+    Local : string
+    Status : string
+    DataReportada : date
+  }
 
-!define LEFT to left
+  ENTITY Comentários {
+    + ComentáriosID : int
+    --
+    Texto : string
+    DataPostada : date
+  }
 
-ENTITY Cidadão {
-  + CidadãoID : int
-  --
-  Nome : string
-  Email : string
-  Senha : string
-}
+  ENTITY Curtida {
+    + CurtidaID : int
+  }
 
-ENTITY Reclamação {
-  + ReclamaçãoID : int
-  --
-  Titulo : string
-  Descrição : string
-  Local : string
-  Status : string
-  DataReportada : date
-}
+  ENTITY Prefeitura {
+    + PrefeituraID : int
+    --
+    Nome : string
+    Funcao : string
+  }
 
-ENTITY Comentários {
-  + ComentáriosID : int
-  --
-  Texto : string
-  DataPostada : date
-}
+  ENTITY Solução {
+    + SoluçãoID : int
+    --
+    Descricao : string
+    DataDeResolucao : date
+  }
 
-ENTITY Curtida {
-  + CurtidaID : int
-}
+  Cidadão --|{ Reclamação : Envia
+  Cidadão --|{ Comentários : Escreve
+  Cidadão --|{ Curtida : Curte
+  Reclamação --|{ Comentários : Tem
+  Reclamação --|{ Curtida : Tem
+  Reclamação --|{ Solução : Tem
+  Solução --|{ Prefeitura : Resolvido Por
 
-ENTITY Prefeitura {
-  + PrefeituraID : int
-  --
-  Nome : string
-  Funcao : string
-}
-
-ENTITY Solução {
-  + SoluçãoID : int
-  --
-  Descricao : string
-  DataDeResolucao : date
-}
-
-Cidadão --|{ Reclamação : Envia
-Cidadão --|{ Comentários : Escreve
-Cidadão --|{ Curtida : Curte
-Reclamação --|{ Comentários : Tem
-Reclamação --|{ Curtida : Tem
-Reclamação --|{ Solução : Tem
-Solução --|{ Prefeitura : Resolvido Por
-
-@enduml
+@enduml ```
 
 ![](https://github.com/gabreaw/cidadeconectada/blob/main/conceitual.jpeg)
 
