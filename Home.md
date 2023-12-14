@@ -291,7 +291,9 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
   Reclamação --|{ Solução : Tem
   Solução --|{ Prefeitura : Resolvido Por
 
-@enduml ```
+@enduml 
+
+```
 
 ![](https://github.com/gabreaw/cidadeconectada/blob/main/conceitual.jpeg)
 
