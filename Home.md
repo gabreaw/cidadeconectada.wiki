@@ -273,7 +273,7 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
     @enduml
 
-![](https://github.com/gabreaw/cidadeconectada/blob/1e3624fb22ac24cc53aec4f08385d2eb4270b853/MapaConceitual.png.png)
+![](https://github.com/gabreaw/cidadeconectada/blob/main/conceitual.jpeg)
 
 
 ### 2.2.2. Fluxos dos casos de uso expandido
