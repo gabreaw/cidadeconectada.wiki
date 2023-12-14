@@ -231,6 +231,7 @@ O BPM do sistema descreve o processo de tratamento de reclamações, desde o rel
 
    @enduml
    ```
+
 ![image](https://github.com/gabreaw/cidadeconectada/assets/114179771/c5866da6-b2e0-4e7a-a3a1-523b2b3e7cec)
 
 ### Modelo Conceitual:
